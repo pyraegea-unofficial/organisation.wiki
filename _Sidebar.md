@@ -1,7 +1,7 @@
 ## Menu
 
-* [Home](Home)
+* [Home](Home.md)
 
 ### Meetings
 
-* [2025-02-23](meetings/2025‐02‐23)
+* [2025-02-23](meetings/2025‐02‐23.md)
