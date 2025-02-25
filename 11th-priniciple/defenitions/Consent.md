@@ -32,7 +32,6 @@ The Istanbul Convention, formally known as the Council of Europe Convention on P
 - Article 36 states that all non-consensual acts of a sexual nature must be criminalized.
 - Consent must be freely given, and any act obtained without it qualifies as sexual violence or rape.
 
-
 ### Greece and the Istanbul Convention
 
 Greece ratified the Istanbul Convention in 2018 and has incorporated its principles into its national legal framework. Under Greek law, consent must be freely given, aligning with the convention’s emphasis:
