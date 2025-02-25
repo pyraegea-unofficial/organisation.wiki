@@ -46,7 +46,3 @@ Consent is breached in situations involving:
 - **Deception**: Lies about critical factors influencing the decision.
 - **Withdrawal**: Continued actions after consent has been withdrawn.
 
-## Conclusion
-
-Consent is a cornerstone of personal autonomy and must always be freely given, informed, and authentic. Deceptive practices that manipulate consent infringe upon this autonomy and can be viewed as breaches of consent under ethical, legal, and international frameworks like the Istanbul Convention, which Greece has ratified.
-
