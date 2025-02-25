@@ -32,15 +32,11 @@ The Istanbul Convention, formally known as the Council of Europe Convention on P
 - Article 36 states that all non-consensual acts of a sexual nature must be criminalized.
 - Consent must be freely given, and any act obtained without it qualifies as sexual violence or rape.
 
-Although the convention does not explicitly address deception, its broader principles of ensuring voluntary and informed consent suggest that deception could breach these standards.
 
 ### Greece and the Istanbul Convention
 
 Greece ratified the Istanbul Convention in 2018 and has incorporated its principles into its national legal framework. Under Greek law, consent must be freely given, aligning with the convention’s emphasis:
 - Article 336 of the Greek Penal Code criminalizes sexual acts committed without consent, even when coercion or force is not present.
-- Greece's adoption of a consent-based approach means deception undermining free will or informed decisions could be legally problematic.
-
-While Greek law does not explicitly define cases where deception invalidates consent, courts could interpret such situations as violations under the influence of the Istanbul Convention.
 
 ## When Consent Is Breached
 
